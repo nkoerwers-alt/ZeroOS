@@ -1,38 +1,30 @@
-# ZeroOS
+# FemboyOS
 
-ZeroOS is a Linux-based mobile operating system project for a Xiaomi Redmi 14C-class ARM64 target. This repository is intentionally structured as a working, buildable prototype that compiles on a Linux host environment while keeping the project ready for later device-specific development.
+FemboyOS is an experimental fictional operating-system experience built as an Android application. It has its own interactive shell, app drawer, quick controls, settings, and simulated built-in apps.
 
-This repository currently includes:
-- a Linux console prototype
-- a futuristic Android app prototype under `android/ZeroOSApp`
-- a GitHub Actions workflow to build a debug APK
+> This is an app-based OS simulation. It does not replace Android, boot the device, or flash firmware.
 
-Build Android app prototype without a PC:
-1. Open the GitHub repository.
-2. Go to the Actions tab.
-3. Run the workflow named `Build ZeroOS Android APK`.
-4. Download the artifact `ZeroOS-debug-apk` when the workflow completes.
-5. Transfer the APK to your phone and tap to install.
+## Preview features
+- Custom home screen and live clock
+- App drawer and app navigation
+- Simulated control center (Wi-Fi, Bluetooth, airplane mode, brightness)
+- Notification shade
+- Accent colours and wallpaper atmospheres
+- GitHub Actions build that attaches an installable APK to a GitHub Release
 
-Important:
-- This is not a real OS image and does not replace Android.
-- It only runs as an Android app prototype.
-- It does not boot the phone or flash anything.
-- It is a visual prototype that demonstrates the ZeroOS shell and design direction.
+## Download
+Open **Releases** and download `FemboyOS.apk` from the preview release.
 
-Android project location:
-- `android/ZeroOSApp/`
+## Build locally
+Requires JDK 17, Android SDK 34, and Gradle 8.7.
 
-ZeroOS app prototype features:
-- black futuristic UI
-- cyan accents
-- touchable app tiles
-- status bar and home view
-- app launcher styling
-
-Build locally on a Linux machine:
 ```bash
 cd android/ZeroOSApp
-gradle wrapper
+gradle wrapper --gradle-version 8.7
 ./gradlew :app:assembleDebug
 ```
+
+APK: `android/ZeroOSApp/app/build/outputs/apk/debug/app-debug.apk`
+
+## Project status
+Early preview. Several built-in apps are interface prototypes and will gain functionality incrementally.
