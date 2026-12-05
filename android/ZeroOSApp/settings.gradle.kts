@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ZeroOSApp"
+rootProject.name = "FemboyOS"
 include(":app")
