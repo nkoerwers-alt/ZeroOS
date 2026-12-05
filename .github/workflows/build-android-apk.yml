@@ -53,8 +53,8 @@ jobs:
       - name: Publish APK GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: femboyos-preview
-          name: FemboyOS Preview
+          tag_name: femboyos-preview-${{ github.run_number }}
+          name: FemboyOS Preview ${{ github.run_number }}
           prerelease: true
           make_latest: false
           files: release/FemboyOS.apk
